@@ -1,0 +1,16 @@
+# .Bat sesh configuration. `sesh list` finds projects through zoxide.
+default_startup_script = ""
+
+[[session_config]]
+name = "dotbat"
+path = "~/.local/share/dotbat"
+
+[session_config.startup]
+cmd = "nvim README.md"
+
+[[session_config]]
+name = "aether"
+path = "~/Projects/aether-agent"
+
+[session_config.startup]
+cmd = "nvim"

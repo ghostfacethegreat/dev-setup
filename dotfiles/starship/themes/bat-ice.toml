@@ -1,0 +1,44 @@
+# .Bat starship prompt — violet / graphite / lavender / silver.
+format = """$directory$git_branch$nodejs$python$lua$golang$rust$java$docker_context$cmd_duration$line_break$jobs$character"""
+
+add_newline = false
+command_timeout = 800
+continuation_prompt = "◇ "
+
+[character]
+success_symbol = "[◆](bold blue)"
+error_symbol = "[◇](bold red)"
+vimcmd_symbol = "[❯](bold bright-cyan)"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+format = "[$path](bold bright-cyan)"
+read_only = " 🔒"
+
+[git_branch]
+symbol = "⑂ "
+format = "[$symbol$branch](bold blue)"
+
+[python]
+symbol = "Py "
+format = "[$symbol$version](bright-cyan)"
+
+[nodejs]
+symbol = "⬢ "
+format = "[$symbol$version](green)"
+
+[lua]
+symbol = "☾ "
+format = "[$symbol$version](blue)"
+
+[cmd_duration]
+min_time = 2000
+format = "[$duration](bold yellow) "
+show_milliseconds = false
+
+[jobs]
+symbol = "✦ "
+
+[line_break]
+disabled = false
