@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: sudo apt-get update && sudo apt-get install -y shellcheck zsh
+
+      - name: Bash syntax
+        run: bash -n install.sh
+
+      - name: ShellCheck
+        run: shellcheck install.sh
+
+      - name: Zsh syntax
+        run: |
+          for f in dotfiles/zsh/.zshrc dotfiles/zsh/.zprofile dotfiles/zsh/.zshenv dotfiles/zsh/shell.zsh; do
+            zsh -n "$f"
+          done
+
+      - name: Smoke test install and uninstall
+        run: |
+          export HOME="$(mktemp -d)"
+          export SHELL="$(command -v zsh)"
+          ./install.sh --no-brew --no-extras
+          test -L "$HOME/.zshrc"
+          test -L "$HOME/.config/nvim"
+          test -L "$HOME/.config/starship"
+          ./install.sh --uninstall
+          test ! -e "$HOME/.zshrc"
+          test ! -e "$HOME/.config/nvim"
