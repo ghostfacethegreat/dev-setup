@@ -1,4 +1,4 @@
--- .Bat Neovim: fast, built-in, dependency-free.
-require("dotbat.options")
-require("dotbat.keymaps")
-require("dotbat.theme")
+-- Neovim configuration: fast, built-in, dependency-free.
+require("ghost.options")
+require("ghost.keymaps")
+require("ghost.theme")

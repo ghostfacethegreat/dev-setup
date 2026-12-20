@@ -1,5 +1,4 @@
-# .Bat Ghostty configuration.
-# Ghostty is optional; macOS Terminal remains the default shell app.
+# Ghostty terminal configuration.
 theme = catppuccin-mocha
 font-family = "JetBrains Mono Nerd Font"
 font-size = 12

@@ -16,4 +16,4 @@ opt.updatetime = 250
 opt.hlsearch = false
 opt.wrap = false
 opt.scrolloff = 4
-opt.sessionsoptions = "curdir,folds,help,tabpages,winsize"
+opt.sessionoptions = "curdir,folds,help,tabpages,winsize"

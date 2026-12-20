@@ -1,4 +1,4 @@
-# .Bat starship prompt — violet / graphite / lavender / silver.
+# Starship prompt — violet / graphite / lavender / silver.
 format = """$directory$git_branch$nodejs$python$lua$golang$rust$java$docker_context$cmd_duration$line_break$jobs$character"""
 
 add_newline = false

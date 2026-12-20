@@ -1,4 +1,4 @@
-# .Bat workmux configuration.
+# workmux -- git worktrees with an agent in every pane.
 # Uses the locally installed OpenCode as the primary agent.
 agent: opencode
 

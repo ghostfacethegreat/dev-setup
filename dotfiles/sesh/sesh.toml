@@ -1,16 +1,11 @@
-# .Bat sesh configuration. `sesh list` finds projects through zoxide.
+# sesh -- tmux session picker. `sesh list` finds projects through zoxide.
 default_startup_script = ""
 
-[[session_config]]
-name = "dotbat"
-path = "~/.local/share/dotbat"
-
-[session_config.startup]
-cmd = "nvim README.md"
-
-[[session_config]]
-name = "aether"
-path = "~/Projects/aether-agent"
-
-[session_config.startup]
-cmd = "nvim"
+# Add your own sessions:
+#
+# [[session_config]]
+# name = "my-project"
+# path = "~/Projects/my-project"
+#
+# [session_config.startup]
+# cmd = "nvim"
